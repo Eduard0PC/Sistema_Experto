@@ -1,23 +1,23 @@
 import tkinter as tk
-from tkinter import messagebox
+from tkinter import messagebox, filedialog
 from PIL import Image, ImageTk
 import os
+import shutil
 
 class SistemaExpertoGUI:
     def __init__(self, root):
         self.root = root
         self.root.title("Sistema Experto - Fotografía")
-        self.root.geometry("550x600")
+        self.root.geometry("650x750")
         
         # Variables de estado
         self.respuestas_usuario = []
         self.indice_pregunta = 0
         self.resultado_encontrado = None # Aquí guardaremos el objeto si hay match
+        self.ruta_imagen_temporal = None # Ruta de la imagen cargada temporalmente
+        self.label_imagen_preview = None # Label para mostrar vista previa
 
         # --- 1. BASE DE CONOCIMIENTO (Simulación) ---
-        # Aquí guardamos las reglas existentes. 
-        # "criterios" debe coincidir en orden con las preguntas.
-        # Ejemplo precargado (Rama 1 del PDF):
         self.base_conocimiento = [
             {
                 "criterios": [
@@ -178,16 +178,19 @@ class SistemaExpertoGUI:
 
     # --- VISTA B: FALLO (Adquisición de Conocimiento) ---
     def construir_interfaz_adquisicion(self):
+        # Resetear la ruta temporal de imagen
+        self.ruta_imagen_temporal = None
+        
         tk.Label(self.root, text="NO SE ENCONTRÓ COINCIDENCIA", font=("Arial", 16, "bold"), fg="#D35400").pack(pady=10)
         
         msg = "El sistema no conoce una respuesta para esta combinación de opciones.\nPor favor, ayúdanos a aprender ingresando el resultado correcto."
-        tk.Label(self.root, text=msg, font=("Arial", 10), wraplength=400, justify="center").pack(pady=5)
+        tk.Label(self.root, text=msg, font=("Arial", 10), wraplength=500, justify="center").pack(pady=5)
 
         # Mostrar el camino que llevó aquí (feedback visual)
         frame_resumen = tk.LabelFrame(self.root, text="Tus respuestas", padx=10, pady=5)
         frame_resumen.pack(pady=10, fill="x", padx=20)
         lbl_resumen = tk.Label(frame_resumen, text=" > ".join(self.respuestas_usuario), 
-                               font=("Arial", 8), wraplength=450, fg="gray")
+                               font=("Arial", 8), wraplength=550, fg="gray")
         lbl_resumen.pack()
 
         # Formulario
@@ -195,15 +198,35 @@ class SistemaExpertoGUI:
         frame_form.pack(pady=10)
 
         tk.Label(frame_form, text="Título/Nombre:", font=("Arial", 10, "bold")).grid(row=0, column=0, sticky="e", padx=5, pady=5)
-        self.entry_titulo = tk.Entry(frame_form, width=30)
+        self.entry_titulo = tk.Entry(frame_form, width=35)
         self.entry_titulo.grid(row=0, column=1, padx=5, pady=5)
 
-        tk.Label(frame_form, text="Nombre archivo Imagen:", font=("Arial", 10, "bold")).grid(row=1, column=0, sticky="e", padx=5, pady=5)
-        self.entry_imagen = tk.Entry(frame_form, width=30)
-        self.entry_imagen.grid(row=1, column=1, padx=5, pady=5)
+        # Frame para la carga de imagen
+        frame_imagen = tk.Frame(frame_form)
+        frame_imagen.grid(row=1, column=0, columnspan=2, padx=5, pady=5, sticky="ew")
+        
+        tk.Label(frame_imagen, text="Imagen:", font=("Arial", 10, "bold")).grid(row=0, column=0, sticky="e", padx=5, pady=5)
+        
+        frame_imagen_botones = tk.Frame(frame_imagen)
+        frame_imagen_botones.grid(row=0, column=1, padx=5, pady=5)
+        
+        self.entry_imagen = tk.Entry(frame_imagen_botones, width=25)
+        self.entry_imagen.grid(row=0, column=0, padx=5)
+        
+        btn_cargar_imagen = tk.Button(frame_imagen_botones, text="Cargar Imagen", font=("Arial", 9),
+                                      bg="#3498DB", fg="white", command=self.cargar_imagen_temporal)
+        btn_cargar_imagen.grid(row=0, column=1, padx=5)
+
+        # Vista previa de imagen
+        frame_preview = tk.LabelFrame(self.root, text="Vista Previa de Imagen", padx=10, pady=5)
+        frame_preview.pack(pady=10, padx=20)
+        
+        self.label_imagen_preview = tk.Label(frame_preview, text="No hay imagen cargada", 
+                                             font=("Arial", 9), fg="gray", width=50, height=10)
+        self.label_imagen_preview.pack(pady=10)
 
         tk.Label(frame_form, text="Explicación:", font=("Arial", 10, "bold")).grid(row=2, column=0, sticky="ne", padx=5, pady=5)
-        self.text_descripcion = tk.Text(frame_form, width=30, height=4, font=("Arial", 9))
+        self.text_descripcion = tk.Text(frame_form, width=35, height=4, font=("Arial", 9))
         self.text_descripcion.grid(row=2, column=1, padx=5, pady=5)
 
         # Botones
@@ -215,26 +238,99 @@ class SistemaExpertoGUI:
                                command=self.mostrar_menu_principal)
         btn_inicio.pack(pady=5)
 
+    def cargar_imagen_temporal(self):
+        """Abre un diálogo para seleccionar una imagen y la muestra en vista previa"""
+        # Tipos de archivos de imagen soportados
+        tipos_archivo = [
+            ("Archivos de imagen", "*.png *.jpg *.jpeg *.gif *.bmp *.tiff"),
+            ("Todos los archivos", "*.*")
+        ]
+        
+        ruta_seleccionada = filedialog.askopenfilename(
+            title="Seleccionar Imagen",
+            filetypes=tipos_archivo
+        )
+        
+        if ruta_seleccionada:
+            try:
+                # Guardar la ruta temporal
+                self.ruta_imagen_temporal = ruta_seleccionada
+                
+                # Extraer solo el nombre del archivo
+                nombre_archivo = os.path.basename(ruta_seleccionada)
+                self.entry_imagen.delete(0, tk.END)
+                self.entry_imagen.insert(0, nombre_archivo)
+                
+                # Mostrar vista previa
+                self.mostrar_vista_previa(ruta_seleccionada)
+                
+            except Exception as e:
+                messagebox.showerror("Error", f"No se pudo cargar la imagen: {str(e)}")
+    
+    def mostrar_vista_previa(self, ruta_imagen):
+        """Muestra una vista previa de la imagen seleccionada"""
+        try:
+            # Cargar la imagen
+            imagen_original = Image.open(ruta_imagen)
+            # Redimensionar manteniendo la proporción (máximo 300x200)
+            imagen_original.thumbnail((300, 200), Image.Resampling.LANCZOS)
+            imagen_tk = ImageTk.PhotoImage(imagen_original)
+            
+            # Actualizar el label de vista previa
+            if self.label_imagen_preview:
+                self.label_imagen_preview.config(image=imagen_tk, text="")
+                self.label_imagen_preview.image = imagen_tk  # Mantener referencia
+        except Exception as e:
+            messagebox.showerror("Error", f"No se pudo mostrar la vista previa: {str(e)}")
+            if self.label_imagen_preview:
+                self.label_imagen_preview.config(image="", text=f"Error al cargar imagen")
+
     def guardar_conocimiento(self):
         titulo = self.entry_titulo.get()
-        ruta_img = self.entry_imagen.get()
+        nombre_img = self.entry_imagen.get()
         desc = self.text_descripcion.get("1.0", tk.END).strip()
 
-        if not titulo or not ruta_img or not desc:
+        if not titulo or not nombre_img or not desc:
             messagebox.showwarning("Datos incompletos", "Por favor llena todos los campos para enseñar al sistema.")
             return
 
-        # Agregar a la base de conocimiento en memoria
+        # Si hay una imagen temporal cargada, copiarla a la carpeta img
+        nombre_archivo_final = nombre_img
+        if self.ruta_imagen_temporal:
+            try:
+                # Asegurar que la carpeta img existe
+                carpeta_img = "img"
+                if not os.path.exists(carpeta_img):
+                    os.makedirs(carpeta_img)
+                
+                # Ruta destino en la carpeta img
+                ruta_destino = os.path.join(carpeta_img, nombre_img)
+                
+                # Copiar la imagen temporal a la carpeta img
+                shutil.copy2(self.ruta_imagen_temporal, ruta_destino)
+                nombre_archivo_final = nombre_img
+                
+            except Exception as e:
+                messagebox.showerror("Error", f"No se pudo copiar la imagen: {str(e)}\nLa información se guardará sin la imagen.")
+                # Continuar sin la imagen copiada
+
+        # Agregar a la base de conocimiento en memoria (tiempo de ejecución)
         nuevo_hecho = {
-            "criterios": self.respuestas_usuario, # Las respuestas que llevaron aquí
-            "imagen": ruta_img,
+            "criterios": self.respuestas_usuario.copy(), # Las respuestas que llevaron aquí
+            "imagen": nombre_archivo_final,
             "explicacion": desc,
             "titulo": titulo
         }
         
         self.base_conocimiento.append(nuevo_hecho)
         
-        messagebox.showinfo("Aprendizaje Exitoso", "¡Gracias! El sistema ha aprendido esta nueva regla.\nSi vuelves a consultar con estas opciones, dará esta respuesta.")
+        messagebox.showinfo("Aprendizaje Exitoso", 
+                          f"¡Gracias! El sistema ha aprendido esta nueva regla en tiempo de ejecución.\n"
+                          f"Si vuelves a consultar con estas opciones, dará esta respuesta.\n\n"
+                          f"Reglas aprendidas: {len(self.base_conocimiento)}")
+        
+        # Limpiar la ruta temporal
+        self.ruta_imagen_temporal = None
         self.mostrar_menu_principal()
 
 # --- EJECUCIÓN ---
