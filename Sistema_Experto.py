@@ -264,7 +264,7 @@ class SistemaExpertoGUI:
         frame_preview.pack(pady=10, padx=20)
         
         self.label_imagen_preview = tk.Label(frame_preview, text="No hay imagen cargada", 
-                                             font=("Arial", 9), fg="gray", width=50, height=10)
+                                             font=("Arial", 9), fg="gray")
         self.label_imagen_preview.pack(pady=10)
 
         tk.Label(frame_form, text="Explicación:", font=("Arial", 10, "bold")).grid(row=2, column=0, sticky="ne", padx=5, pady=5)
@@ -318,14 +318,14 @@ class SistemaExpertoGUI:
             imagen_original.thumbnail((300, 200), Image.Resampling.LANCZOS)
             imagen_tk = ImageTk.PhotoImage(imagen_original)
             
-            # Actualizar el label de vista previa
+            # Label de vista previa
             if self.label_imagen_preview:
-                self.label_imagen_preview.config(image=imagen_tk, text="")
+                self.label_imagen_preview.config(image=imagen_tk, text="", width=0, height=0)
                 self.label_imagen_preview.image = imagen_tk  # Mantener referencia
         except Exception as e:
             messagebox.showerror("Error", f"No se pudo mostrar la vista previa: {str(e)}")
             if self.label_imagen_preview:
-                self.label_imagen_preview.config(image="", text=f"Error al cargar imagen")
+                self.label_imagen_preview.config(image="", text=f"Error al cargar imagen", width=0, height=0)
 
     def guardar_conocimiento(self):
         titulo = self.entry_titulo.get()
