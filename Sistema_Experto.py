@@ -3,6 +3,7 @@ from tkinter import messagebox, filedialog
 from PIL import Image, ImageTk
 import os
 import shutil
+import json
 
 class SistemaExpertoGUI:
     def __init__(self, root):
@@ -16,21 +17,12 @@ class SistemaExpertoGUI:
         self.resultado_encontrado = None # Aquí guardaremos el objeto si hay match
         self.ruta_imagen_temporal = None # Ruta de la imagen cargada temporalmente
         self.label_imagen_preview = None # Label para mostrar vista previa
+        
+        # Archivo JSON para la base de conocimientos
+        self.archivo_json = "base_conocimiento.json"
 
-        # --- 1. BASE DE CONOCIMIENTO (Simulación) ---
-        self.base_conocimiento = [
-            {
-                "criterios": [
-                    "Referencia técnica", 
-                    "Intenso / Dramático", 
-                    "Personas", 
-                    "Luz dura (alto contraste)"
-                ],
-                "imagen": "foto67.png",
-                "explicacion": "Te recomiendo una fotografía de retrato en sombra definida.",
-                "titulo": "Perfil_Rembrandt_002"
-            }
-        ]
+        # --- 1. BASE DE CONOCIMIENTO (Cargada desde JSON) ---
+        self.base_conocimiento = self.cargar_base_conocimiento()
         
         # --- 2. BASE DE PREGUNTAS ---
         self.preguntas = [
@@ -55,6 +47,58 @@ class SistemaExpertoGUI:
         # Iniciar con el menú principal
         self.mostrar_menu_principal()
 
+    def cargar_base_conocimiento(self):
+        """Carga la base de conocimientos desde el archivo JSON"""
+        try:
+            if os.path.exists(self.archivo_json):
+                with open(self.archivo_json, 'r', encoding='utf-8') as f:
+                    return json.load(f)
+            else:
+                # Si no existe el archivo, retornar la base por defecto
+                base_default = [
+                    {
+                        "criterios": [
+                            "Referencia técnica", 
+                            "Intenso / Dramático", 
+                            "Personas", 
+                            "Luz dura (alto contraste)"
+                        ],
+                        "imagen": "foto67.png",
+                        "explicacion": "Te recomiendo una fotografía de retrato en sombra definida.",
+                        "titulo": "Perfil_Rembrandt_002"
+                    }
+                ]
+                # Guardar la base por defecto en el archivo JSON
+                self.guardar_base_conocimiento(base_default)
+                return base_default
+        except Exception as e:
+            messagebox.showerror("Error", f"Error al cargar la base de conocimientos: {str(e)}")
+            # Retornar base por defecto en caso de error
+            return [
+                {
+                    "criterios": [
+                        "Referencia técnica", 
+                        "Intenso / Dramático", 
+                        "Personas", 
+                        "Luz dura (alto contraste)"
+                    ],
+                    "imagen": "foto67.png",
+                    "explicacion": "Te recomiendo una fotografía de retrato en sombra definida.",
+                    "titulo": "Perfil_Rembrandt_002"
+                }
+            ]
+    
+    def guardar_base_conocimiento(self, base_conocimiento=None):
+        """Guarda la base de conocimientos en el archivo JSON"""
+        try:
+            if base_conocimiento is None:
+                base_conocimiento = self.base_conocimiento
+            
+            with open(self.archivo_json, 'w', encoding='utf-8') as f:
+                json.dump(base_conocimiento, f, ensure_ascii=False, indent=4)
+        except Exception as e:
+            messagebox.showerror("Error", f"Error al guardar la base de conocimientos: {str(e)}")
+
     def limpiar_ventana(self):
         """Elimina todos los widgets de la ventana actual"""
         for widget in self.root.winfo_children():
@@ -66,8 +110,6 @@ class SistemaExpertoGUI:
         
         tk.Label(self.root, text="SISTEMA EXPERTO DE FOTOGRAFÍA", font=("Arial", 16, "bold"), pady=20).pack()
         tk.Label(self.root, text="Bienvenido", font=("Arial", 12)).pack(pady=10)
-
-        # Solo un botón como pediste
         btn_consulta = tk.Button(self.root, text="Iniciar Consulta", font=("Arial", 12, "bold"), 
                                  bg="#e1e1e1", width=25, height=2,
                                  command=self.iniciar_consulta)
@@ -324,8 +366,11 @@ class SistemaExpertoGUI:
         
         self.base_conocimiento.append(nuevo_hecho)
         
+        # Guardar la base de conocimientos actualizada en el archivo JSON
+        self.guardar_base_conocimiento()
+        
         messagebox.showinfo("Aprendizaje Exitoso", 
-                          f"¡Gracias! El sistema ha aprendido esta nueva regla en tiempo de ejecución.\n"
+                          f"¡Gracias! El sistema ha aprendido esta nueva regla\n"
                           f"Si vuelves a consultar con estas opciones, dará esta respuesta.\n\n"
                           f"Reglas aprendidas: {len(self.base_conocimiento)}")
         
