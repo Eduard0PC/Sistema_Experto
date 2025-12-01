@@ -1,13 +1,1586 @@
 [
     {
         "criterios": [
+            "Inspiración artística",
+            "Intenso / Dramático",
+            "Paisajes / Naturaleza",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "1foto_aaaa.jpg",
+        "explicacion": "Te recomiendo una fotografía de paisaje con alto contraste donde la luz dura define las formas dramáticamente.",
+        "titulo": "Cumbre Contraluz"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Intenso / Dramático",
+            "Paisajes / Naturaleza",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "2foto_aaab.jpg",
+        "explicacion": "Te recomiendo una fotografía de paisaje atmosférico con niebla para un efecto misterioso.",
+        "titulo": "Bosque Neblinoso"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Intenso / Dramático",
+            "Paisajes / Naturaleza",
+            "Nocturna / Neón"
+        ],
+        "imagen": "3foto_aaac.jpg",
+        "explicacion": "Te recomiendo una fotografía de paisaje nocturno de larga exposición que captura el drama del cielo estelar.",
+        "titulo": "Vía Láctea en el Desierto"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Intenso / Dramático",
+            "Personas",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "4foto_aaba.jpg",
+        "explicacion": "Te recomiendo una fotografía de retrato en sombra definida estilo claroscuro.",
+        "titulo": "Perfil Rembrandt"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Intenso / Dramático",
+            "Personas",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "5foto_aabb.jpg",
+        "explicacion": "Te recomiendo una fotografía de retrato con luz de ventana suave para un drama introspectivo.",
+        "titulo": "Mirada Perdida"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Intenso / Dramático",
+            "Personas",
+            "Nocturna / Neón"
+        ],
+        "imagen": "6foto_aabc.jpg",
+        "explicacion": "Te recomiendo una fotografía de retrato urbano nocturno iluminado por luces de neón.",
+        "titulo": "Reflejo Neón"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Intenso / Dramático",
+            "Arquitectura / Edificios",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "7foto_aaca.jpg",
+        "explicacion": "Te recomiendo una fotografía de arquitectura con luz solar directa y sombras geométricas profundas.",
+        "titulo": "Geometría Brutalista"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Intenso / Dramático",
+            "Arquitectura / Edificios",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "8foto_aacb.jpg",
+        "explicacion": "Te recomiendo una fotografía de arquitectura en día nublado que resalta la solemnidad de la estructura.",
+        "titulo": "Catedral Nublada"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Intenso / Dramático",
+            "Arquitectura / Edificios",
+            "Nocturna / Neón"
+        ],
+        "imagen": "9foto_aacc.jpg",
+        "explicacion": "Te recomiendo una fotografía de arquitectura nocturna con estelas de luz y reflejos.",
+        "titulo": "Puente Espectral"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Intenso / Dramático",
+            "Objetos",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "10foto_aada.jpg",
+        "explicacion": "Te recomiendo una fotografía de bodegón dramático con una sola fuente de luz dura.",
+        "titulo": "Bodegón Clásico"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Intenso / Dramático",
+            "Objetos",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "11foto_aadb.jpg",
+        "explicacion": "Te recomiendo una fotografía de objetos con luz de caja suave para un drama sutil.",
+        "titulo": "Herramientas Olvidadas"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Intenso / Dramático",
+            "Objetos",
+            "Nocturna / Neón"
+        ],
+        "imagen": "12foto_aadc.jpg",
+        "explicacion": "Te recomiendo una fotografía de producto o macro con reflejos coloridos de neón.",
+        "titulo": "Cristal y Neón"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Sereno / Minimalista",
+            "Paisajes / Naturaleza",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "13foto_abaa.jpg",
+        "explicacion": "Te recomiendo una fotografía de paisaje minimalista con sombras nítidas sobre formas simples.",
+        "titulo": "Duna Solitaria"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Sereno / Minimalista",
+            "Paisajes / Naturaleza",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "14foto_abab.jpg",
+        "explicacion": "Te recomiendo una fotografía de paisaje de larga exposición con agua efecto seda.",
+        "titulo": "Lago Espejo"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Sereno / Minimalista",
+            "Paisajes / Naturaleza",
+            "Nocturna / Neón"
+        ],
+        "imagen": "15foto_abac.jpg",
+        "explicacion": "Te recomiendo una fotografía de paisaje nevado bajo la luz suave de la luna.",
+        "titulo": "Luna Sobre Nieve"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Sereno / Minimalista",
+            "Personas",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "16foto_abba.jpg",
+        "explicacion": "Te recomiendo una fotografía de silueta humana limpia contra un fondo brillante.",
+        "titulo": "Silueta a Mediodía"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Sereno / Minimalista",
+            "Personas",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "17foto_abbb.jpg",
+        "explicacion": "Te recomiendo una fotografía de retrato en clave alta sobre fondo blanco.",
+        "titulo": "Perfil en Clave Alta"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Sereno / Minimalista",
+            "Personas",
+            "Nocturna / Neón"
+        ],
+        "imagen": "18foto_abbc.jpg",
+        "explicacion": "Te recomiendo una fotografía nocturna de una figura solitaria aislada por la oscuridad.",
+        "titulo": "Figura en la Distancia"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Sereno / Minimalista",
+            "Arquitectura / Edificios",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "19foto_abca.jpg",
+        "explicacion": "Te recomiendo una fotografía de arquitectura minimalista enfocada en muros y sombras.",
+        "titulo": "Muro y Sombra"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Sereno / Minimalista",
+            "Arquitectura / Edificios",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "20foto_abcb.jpg",
+        "explicacion": "Te recomiendo una fotografía de arquitectura limpia con luz suave que resalta las formas.",
+        "titulo": "Interior Zen"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Sereno / Minimalista",
+            "Arquitectura / Edificios",
+            "Nocturna / Neón"
+        ],
+        "imagen": "21foto_abcc.jpg",
+        "explicacion": "Te recomiendo una fotografía nocturna con una iluminación arquitectónica lineal y sutil.",
+        "titulo": "Línea de Luz"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Sereno / Minimalista",
+            "Objetos",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "22foto_abda.jpg",
+        "explicacion": "Te recomiendo una fotografía de un solo objeto proyectando una sombra dura y definida.",
+        "titulo": "Tenedor y Sombra"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Sereno / Minimalista",
+            "Objetos",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "23foto_abdb.jpg",
+        "explicacion": "Te recomiendo una fotografía de bodegón simple en clave alta.",
+        "titulo": "Taza y Vapor"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Sereno / Minimalista",
+            "Objetos",
+            "Nocturna / Neón"
+        ],
+        "imagen": "24foto_abdc.jpg",
+        "explicacion": "Te recomiendo una fotografía macro de un objeto iluminado puntualmente por un LED.",
+        "titulo": "Luz LED"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Alegre / Vibrante",
+            "Paisajes / Naturaleza",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "25foto_acaa.jpg",
+        "explicacion": "Te recomiendo una fotografía de paisaje tropical con colores saturados por el sol.",
+        "titulo": "Playa Tropical"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Alegre / Vibrante",
+            "Paisajes / Naturaleza",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "26foto_acab.jpg",
+        "explicacion": "Te recomiendo una fotografía de paisaje floral donde la luz suave satura los colores.",
+        "titulo": "Campo de Flores"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Alegre / Vibrante",
+            "Paisajes / Naturaleza",
+            "Nocturna / Neón"
+        ],
+        "imagen": "27foto_acac.jpg",
+        "explicacion": "Te recomiendo una fotografía de paisaje nocturno con los colores vibrantes de una aurora.",
+        "titulo": "Aurora Boreal"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Alegre / Vibrante",
+            "Personas",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "28foto_acba.jpg",
+        "explicacion": "Te recomiendo una fotografía de acción congelada bajo un sol brillante.",
+        "titulo": "Salto Colorido"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Alegre / Vibrante",
+            "Personas",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "29foto_acbb.jpg",
+        "explicacion": "Te recomiendo una fotografía de retrato alegre con luz suave y halagadora.",
+        "titulo": "Sonrisa Genuina"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Alegre / Vibrante",
+            "Personas",
+            "Nocturna / Neón"
+        ],
+        "imagen": "30foto_acbc.jpg",
+        "explicacion": "Te recomiendo una fotografía de retrato artístico iluminado por neones de colores.",
+        "titulo": "Retrato Neón"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Alegre / Vibrante",
+            "Arquitectura / Edificios",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "31foto_acca.jpg",
+        "explicacion": "Te recomiendo una fotografía de arquitectura con muros de colores brillantes y contrastados.",
+        "titulo": "Muro Color"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Alegre / Vibrante",
+            "Arquitectura / Edificios",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "32foto_accb.jpg",
+        "explicacion": "Te recomiendo una fotografía de arquitectura con tonos pastel bajo luz difusa.",
+        "titulo": "Fachada Pastel"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Alegre / Vibrante",
+            "Arquitectura / Edificios",
+            "Nocturna / Neón"
+        ],
+        "imagen": "33foto_accc.jpg",
+        "explicacion": "Te recomiendo una fotografía de paisaje urbano nocturno vibrante con luces de neón.",
+        "titulo": "Ciudad Neón"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Alegre / Vibrante",
+            "Objetos",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "34foto_acda.jpg",
+        "explicacion": "Te recomiendo una fotografía de bodegón estilo Pop Art con colores fuertes.",
+        "titulo": "Bodegón Pop"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Alegre / Vibrante",
+            "Objetos",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "35foto_acdb.jpg",
+        "explicacion": "Te recomiendo una fotografía de objetos coloridos capturados con luz suave y limpia.",
+        "titulo": "Dulces y Color"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Alegre / Vibrante",
+            "Objetos",
+            "Nocturna / Neón"
+        ],
+        "imagen": "36foto_acdc.jpg",
+        "explicacion": "Te recomiendo una fotografía de objetos retro iluminados vibrante por neones.",
+        "titulo": "Juguetes Retro Neón"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Nostálgico / Melancólico",
+            "Paisajes / Naturaleza",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "37foto_adaa.jpg",
+        "explicacion": "Te recomiendo una fotografía de paisaje durante la hora dorada con sombras largas.",
+        "titulo": "Atardecer Dorado"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Nostálgico / Melancólico",
+            "Paisajes / Naturaleza",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "38foto_adab.jpg",
+        "explicacion": "Te recomiendo una fotografía de paisaje invernal o nublado con tonos desaturados.",
+        "titulo": "Playa Invierno"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Nostálgico / Melancólico",
+            "Paisajes / Naturaleza",
+            "Nocturna / Neón"
+        ],
+        "imagen": "39foto_adac.jpg",
+        "explicacion": "Te recomiendo una fotografía de paisaje nocturno silencioso iluminado por la luna.",
+        "titulo": "Camino en la Noche"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Nostálgico / Melancólico",
+            "Personas",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "40foto_adba.jpg",
+        "explicacion": "Te recomiendo una fotografía de retrato con sombras largas típicas del atardecer.",
+        "titulo": "Sombra Larga"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Nostálgico / Melancólico",
+            "Personas",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "41foto_adbb.jpg",
+        "explicacion": "Te recomiendo una fotografía de retrato introspectivo junto a una ventana.",
+        "titulo": "Reflejo Ventana"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Nostálgico / Melancólico",
+            "Personas",
+            "Nocturna / Neón"
+        ],
+        "imagen": "42foto_adbc.jpg",
+        "explicacion": "Te recomiendo una fotografía de retrato nocturno con atmósfera cinematográfica melancólica.",
+        "titulo": "Espera Nocturna"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Nostálgico / Melancólico",
+            "Arquitectura / Edificios",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "43foto_adca.jpg",
+        "explicacion": "Te recomiendo una fotografía de ruinas o edificios antiguos bajo la luz del atardecer.",
+        "titulo": "Ruinas al Atardecer"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Nostálgico / Melancólico",
+            "Arquitectura / Edificios",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "44foto_adcb.jpg",
+        "explicacion": "Te recomiendo una fotografía de edificios abandonados con luz suave y difusa.",
+        "titulo": "Edificio Abandonado"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Nostálgico / Melancólico",
+            "Arquitectura / Edificios",
+            "Nocturna / Neón"
+        ],
+        "imagen": "45foto_adcc.jpg",
+        "explicacion": "Te recomiendo una fotografía de una calle vacía iluminada por una vieja farola o neón.",
+        "titulo": "Callejón Vacío"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Nostálgico / Melancólico",
+            "Objetos",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "46foto_adda.jpg",
+        "explicacion": "Te recomiendo una fotografía de objetos antiguos donde la luz dura resalta la textura del tiempo.",
+        "titulo": "Reloj Antiguo"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Nostálgico / Melancólico",
+            "Objetos",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "47foto_addb.jpg",
+        "explicacion": "Te recomiendo una fotografía de recuerdos personales con una iluminación suave.",
+        "titulo": "Cartas Viejas"
+    },
+    {
+        "criterios": [
+            "Inspiración artística",
+            "Nostálgico / Melancólico",
+            "Objetos",
+            "Nocturna / Neón"
+        ],
+        "imagen": "48foto_addc.jpg",
+        "explicacion": "Te recomiendo una fotografía de un objeto vintage iluminado dramáticamente en la oscuridad.",
+        "titulo": "Teléfono Antiguo"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Intenso / Dramático",
+            "Paisajes / Naturaleza",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "49foto_baaa.jpg",
+        "explicacion": "Te recomiendo una fotografía de paisaje a contraluz para analizar la medición en alto contraste.",
+        "titulo": "Estudio Contraluz"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Intenso / Dramático",
+            "Paisajes / Naturaleza",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "50foto_baab.jpg",
+        "explicacion": "Te recomiendo una fotografía de paisaje con teleobjetivo en niebla para observar la compresión de planos.",
+        "titulo": "Compresión en Niebla"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Intenso / Dramático",
+            "Paisajes / Naturaleza",
+            "Nocturna / Neón"
+        ],
+        "imagen": "51foto_baac.jpg",
+        "explicacion": "Te recomiendo una fotografía de astrofotografía que utilice la técnica de apilamiento de enfoque.",
+        "titulo": "Técnica Apilado Estrellas"
+    },
+    {
+        "criterios": [
             "Referencia técnica",
             "Intenso / Dramático",
             "Personas",
             "Luz dura (alto contraste)"
         ],
-        "imagen": "foto67.png",
-        "explicacion": "Te recomiendo una fotografía de retrato en sombra definida.",
-        "titulo": "Perfil_Rembrandt_002"
+        "imagen": "52foto_baba.jpg",
+        "explicacion": "Te recomiendo una fotografía de retrato con esquema de iluminación Rembrandt.",
+        "titulo": "Esquema Rembrandt"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Intenso / Dramático",
+            "Personas",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "53foto_babb.jpg",
+        "explicacion": "Te recomiendo una fotografía de retrato en clave baja utilizando iluminación difusa.",
+        "titulo": "Esquema Mariposa Suave"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Intenso / Dramático",
+            "Personas",
+            "Nocturna / Neón"
+        ],
+        "imagen": "54foto_babc.jpg",
+        "explicacion": "Te recomiendo una fotografía de retrato realizada con sincronización lenta de flash.",
+        "titulo": "Sincronización Flash Lenta"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Intenso / Dramático",
+            "Arquitectura / Edificios",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "55foto_baca.jpg",
+        "explicacion": "Te recomiendo una fotografía de arquitectura que utilice sombras duras como líneas guía.",
+        "titulo": "Estudio Líneas Guía"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Intenso / Dramático",
+            "Arquitectura / Edificios",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "56foto_bacb.jpg",
+        "explicacion": "Te recomiendo una fotografía de interior realizada con técnica HDR y luz suave.",
+        "titulo": "HDR Interior"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Intenso / Dramático",
+            "Arquitectura / Edificios",
+            "Nocturna / Neón"
+        ],
+        "imagen": "57foto_bacc.jpg",
+        "explicacion": "Te recomiendo una fotografía de larga exposición urbana mostrando estelas de luz.",
+        "titulo": "Técnica Estelas de Luz"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Intenso / Dramático",
+            "Objetos",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "58foto_bada.jpg",
+        "explicacion": "Te recomiendo una fotografía macro con luz lateral dura que revele texturas extremas.",
+        "titulo": "Textura Macro"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Intenso / Dramático",
+            "Objetos",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "59foto_badb.jpg",
+        "explicacion": "Te recomiendo una fotografía de bodegón en clave baja con iluminación suave controlada.",
+        "titulo": "Bodegón Clave Baja"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Intenso / Dramático",
+            "Objetos",
+            "Nocturna / Neón"
+        ],
+        "imagen": "60foto_badc.jpg",
+        "explicacion": "Te recomiendo una fotografía de objetos iluminados mediante la técnica de 'light painting'.",
+        "titulo": "Técnica Light Painting"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Sereno / Minimalista",
+            "Paisajes / Naturaleza",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "61foto_bbaa.jpg",
+        "explicacion": "Te recomiendo una fotografía de paisaje que utilice efectivamente el espacio negativo.",
+        "titulo": "Espacio Negativo"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Sereno / Minimalista",
+            "Paisajes / Naturaleza",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "62foto_bbab.jpg",
+        "explicacion": "Te recomiendo una fotografía de larga exposición diurna con filtros ND.",
+        "titulo": "Larga Exposición Diurna"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Sereno / Minimalista",
+            "Paisajes / Naturaleza",
+            "Nocturna / Neón"
+        ],
+        "imagen": "63foto_bbac.jpg",
+        "explicacion": "Te recomiendo una fotografía de paisaje capturada durante la hora azul.",
+        "titulo": "Hora Azul"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Sereno / Minimalista",
+            "Personas",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "64foto_bbba.jpg",
+        "explicacion": "Te recomiendo una fotografía de silueta pura lograda mediante exposición al fondo.",
+        "titulo": "Silueta Pura"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Sereno / Minimalista",
+            "Personas",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "65foto_bbbb.jpg",
+        "explicacion": "Te recomiendo una fotografía de retrato con esquema de iluminación en clave alta.",
+        "titulo": "Esquema Clave Alta"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Sereno / Minimalista",
+            "Personas",
+            "Nocturna / Neón"
+        ],
+        "imagen": "66foto_bbbc.jpg",
+        "explicacion": "Te recomiendo una fotografía con desenfoque de movimiento intencional en ambiente nocturno.",
+        "titulo": "Desenfoque de Movimiento"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Sereno / Minimalista",
+            "Arquitectura / Edificios",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "67foto_bbca.jpg",
+        "explicacion": "Te recomiendo una fotografía de composición geométrica arquitectónica abstracta.",
+        "titulo": "Composición Geométrica"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Sereno / Minimalista",
+            "Arquitectura / Edificios",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "68foto_bbcb.jpg",
+        "explicacion": "Te recomiendo una fotografía de arquitectura con corrección de perspectiva aplicada.",
+        "titulo": "Corrección de Perspectiva"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Sereno / Minimalista",
+            "Arquitectura / Edificios",
+            "Nocturna / Neón"
+        ],
+        "imagen": "69foto_bbcc.jpg",
+        "explicacion": "Te recomiendo una fotografía nocturna urbana para analizar el balance de blancos.",
+        "titulo": "Balance Blancos Nocturno"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Sereno / Minimalista",
+            "Objetos",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "70foto_bbda.jpg",
+        "explicacion": "Te recomiendo una fotografía de una concha solitaria con sombras definidas para estudiar texturas.",
+        "titulo": "La Concha Solitaria"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Sereno / Minimalista",
+            "Objetos",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "71foto_bbdb.jpg",
+        "explicacion": "Te recomiendo una fotografía con una composición cosmética minimalista e iluminación difusa.",
+        "titulo": "Estudio de Cosmética Minimalista"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Sereno / Minimalista",
+            "Objetos",
+            "Nocturna / Neón"
+        ],
+        "imagen": "72foto_bbdc.jpg",
+        "explicacion": "Te recomiendo una fotografía de tablillas de madera iluminadas en un entorno oscuro y quieto.",
+        "titulo": "Tablillas Ema en la Penumbra"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Alegre / Vibrante",
+            "Paisajes / Naturaleza",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "73foto_bcaa.jpg",
+        "explicacion": "Te recomiendo una fotografía de un paisaje de dunas doradas bajo un cielo azul intenso.",
+        "titulo": "Dunas bajo el Cielo Azul"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Alegre / Vibrante",
+            "Paisajes / Naturaleza",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "74foto_bcab.jpg",
+        "explicacion": "Te recomiendo una fotografía de un amanecer brumoso sobre montañas que evoca esperanza.",
+        "titulo": "Amanecer Brumoso en las Montañas"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Alegre / Vibrante",
+            "Paisajes / Naturaleza",
+            "Nocturna / Neón"
+        ],
+        "imagen": "75foto_bcac.jpg",
+        "explicacion": "Te recomiendo una fotografía de una escena festiva con fuegos artificiales y siluetas.",
+        "titulo": "Siluetas y Fuegos Artificiales"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Alegre / Vibrante",
+            "Personas",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "76foto_bcba.jpg",
+        "explicacion": "Te recomiendo una fotografía de un retrato sonriente bajo luz solar directa para resaltar la energía.",
+        "titulo": "Sonrisa en Alto Contraste"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Alegre / Vibrante",
+            "Personas",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "77foto_bcbb.jpg",
+        "explicacion": "Te recomiendo una fotografía de un retrato juvenil enmarcado por naturaleza con luz filtrada.",
+        "titulo": "Retrato entre el Follaje"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Alegre / Vibrante",
+            "Personas",
+            "Nocturna / Neón"
+        ],
+        "imagen": "78foto_bcbc.jpg",
+        "explicacion": "Te recomiendo una fotografía de una multitud bailando con energía en un ambiente de club nocturno.",
+        "titulo": "Energía Colectiva en la Pista"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Alegre / Vibrante",
+            "Arquitectura / Edificios",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "79foto_bcca.jpg",
+        "explicacion": "Te recomiendo una fotografía de fachadas arquitectónicas de colores vivos saturados por el sol.",
+        "titulo": "Cromatismo en Burano"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Alegre / Vibrante",
+            "Arquitectura / Edificios",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "80foto_bccb.jpg",
+        "explicacion": "Te recomiendo una fotografía de detalles arquitectónicos coloridos con iluminación suave y pastel.",
+        "titulo": "Torre del Parc Güell"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Alegre / Vibrante",
+            "Arquitectura / Edificios",
+            "Nocturna / Neón"
+        ],
+        "imagen": "81foto_bccc.jpg",
+        "explicacion": "Te recomiendo una fotografía de atracciones de feria iluminadas que destacan en la noche.",
+        "titulo": "Atracción de Feria Neón"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Alegre / Vibrante",
+            "Objetos",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "82foto_bcda.jpg",
+        "explicacion": "Te recomiendo una fotografía de burbujas de jabón con reflejos iridiscentes bajo luz directa.",
+        "titulo": "Burbujas Iridiscentes"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Alegre / Vibrante",
+            "Objetos",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "83foto_bcdb.jpg",
+        "explicacion": "Te recomiendo una fotografía de una composición de dulces en tonos pastel suaves y amables.",
+        "titulo": "Dulces Pastel"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Alegre / Vibrante",
+            "Objetos",
+            "Nocturna / Neón"
+        ],
+        "imagen": "84foto_bcdc.jpg",
+        "explicacion": "Te recomiendo una fotografía de un letrero de neón brillante en un entorno oscuro.",
+        "titulo": "Señalética Arcade"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Nostálgico / Melancólico",
+            "Paisajes / Naturaleza",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "85foto_bdaa.jpg",
+        "explicacion": "Te recomiendo una fotografía de un paisaje urbano bañado en la luz dorada y nostálgica del atardecer.",
+        "titulo": "Ciudad en la Hora Dorada"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Nostálgico / Melancólico",
+            "Paisajes / Naturaleza",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "86foto_bdab.jpg",
+        "explicacion": "Te recomiendo una fotografía con una vista costera brumosa que parece un recuerdo desvanecido.",
+        "titulo": "Bahía Brumosa"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Nostálgico / Melancólico",
+            "Paisajes / Naturaleza",
+            "Nocturna / Neón"
+        ],
+        "imagen": "87foto_bdac.jpg",
+        "explicacion": "Te recomiendo una fotografía de un faro al anochecer con estética de película antigua.",
+        "titulo": "Faro en Celuloide"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Nostálgico / Melancólico",
+            "Personas",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "88foto_bdba.jpg",
+        "explicacion": "Te recomiendo una fotografía de una escena cotidiana en blanco y negro con estilo retro.",
+        "titulo": "Peluquería de los 70"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Nostálgico / Melancólico",
+            "Personas",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "89foto_bdbb.jpg",
+        "explicacion": "Te recomiendo una fotografía de una caminata urbana con estilo cinemático y atemporal.",
+        "titulo": "Paseo Vintage"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Nostálgico / Melancólico",
+            "Personas",
+            "Nocturna / Neón"
+        ],
+        "imagen": "90foto_bdbc.jpg",
+        "explicacion": "Te recomiendo una fotografía de una silueta contemplativa mirando hacia la ciudad nocturna.",
+        "titulo": "Observador Urbano"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Nostálgico / Melancólico",
+            "Arquitectura / Edificios",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "91foto_bdca.jpg",
+        "explicacion": "Te recomiendo una fotografía de texturas arquitectónicas desgastadas bajo luz solar directa.",
+        "titulo": "Texturas de Venecia"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Nostálgico / Melancólico",
+            "Arquitectura / Edificios",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "92foto_bdcb.jpg",
+        "explicacion": "Te recomiendo una fotografía de una calle antigua iluminada suavemente por el crepúsculo.",
+        "titulo": "Callejón al Atardecer"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Nostálgico / Melancólico",
+            "Arquitectura / Edificios",
+            "Nocturna / Neón"
+        ],
+        "imagen": "93foto_bdcc.jpg",
+        "explicacion": "Te recomiendo una fotografía de un restaurante estilo diner iluminado con neones clásicos.",
+        "titulo": "Diner Retro"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Nostálgico / Melancólico",
+            "Objetos",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "94foto_bdda.jpg",
+        "explicacion": "Te recomiendo una fotografía de una cámara antigua sobre madera destacando sus materiales.",
+        "titulo": "Cámara Vintage"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Nostálgico / Melancólico",
+            "Objetos",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "95foto_bddb.jpg",
+        "explicacion": "Te recomiendo una fotografía de una composición relajada con un libro y café bajo luz suave.",
+        "titulo": "Lectura y Café"
+    },
+    {
+        "criterios": [
+            "Referencia técnica",
+            "Nostálgico / Melancólico",
+            "Objetos",
+            "Nocturna / Neón"
+        ],
+        "imagen": "96foto_bddc.jpg",
+        "explicacion": "Te recomiendo una fotografía de un televisor antiguo encendido iluminando una habitación oscura.",
+        "titulo": "El Brillo del CRT"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Intenso / Dramático",
+            "Paisajes / Naturaleza",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "97foto_caaa.jpg",
+        "explicacion": "Te recomiendo una fotografía con una silueta de montaña dramática en contraluz intenso.",
+        "titulo": "Silueta de Montaña Dramática"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Intenso / Dramático",
+            "Paisajes / Naturaleza",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "98foto_caab.jpg",
+        "explicacion": "Te recomiendo una fotografía que muestre la presencia intensa y peligrosa de un tigre en el bosque.",
+        "titulo": "El Tigre en la Espesura"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Intenso / Dramático",
+            "Paisajes / Naturaleza",
+            "Nocturna / Neón"
+        ],
+        "imagen": "99foto_caac.jpg",
+        "explicacion": "Te recomiendo una fotografía del impacto visual violento de un rayo en una tormenta.",
+        "titulo": "Furia Eléctrica"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Intenso / Dramático",
+            "Personas",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "100foto_caba.jpg",
+        "explicacion": "Te recomiendo una fotografía de un retrato dramático con sombras muy marcadas y definidas.",
+        "titulo": "Sombras Dramáticas"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Intenso / Dramático",
+            "Personas",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "101foto_cabb.jpg",
+        "explicacion": "Te recomiendo una fotografía que capture un momento de conexión emocional intensa entre dos personas.",
+        "titulo": "Conexión Profunda"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Intenso / Dramático",
+            "Personas",
+            "Nocturna / Neón"
+        ],
+        "imagen": "102foto_cabc.jpg",
+        "explicacion": "Te recomiendo una fotografía de la energía caótica de una multitud en un concierto nocturno.",
+        "titulo": "Marea Humana"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Intenso / Dramático",
+            "Arquitectura / Edificios",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "103foto_caca.jpg",
+        "explicacion": "Te recomiendo una fotografía de la geometría pura y dominante de un rascacielos bajo el sol.",
+        "titulo": "Verticalidad Absoluta"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Intenso / Dramático",
+            "Arquitectura / Edificios",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "104foto_cacb.jpg",
+        "explicacion": "Te recomiendo una fotografía de un umbral oscuro y misterioso con luz suave filtrada.",
+        "titulo": "El Umbral"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Intenso / Dramático",
+            "Arquitectura / Edificios",
+            "Nocturna / Neón"
+        ],
+        "imagen": "105foto_cacc.jpg",
+        "explicacion": "Te recomiendo una fotografía de un paisaje urbano dramático bajo una tormenta nocturna.",
+        "titulo": "Tormenta Urbana"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Intenso / Dramático",
+            "Objetos",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "106foto_cada.jpg",
+        "explicacion": "Te recomiendo una fotografía con un primer plano intenso de fuego saliendo de un hidrante.",
+        "titulo": "Hidrante en Llamas"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Intenso / Dramático",
+            "Objetos",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "107foto_cadb.jpg",
+        "explicacion": "Te recomiendo una fotografía del fuerte contraste cromático de una rosa roja sobre negro.",
+        "titulo": "Rosa Negra"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Intenso / Dramático",
+            "Objetos",
+            "Nocturna / Neón"
+        ],
+        "imagen": "108foto_cadc.jpg",
+        "explicacion": "Te recomiendo una fotografía de un letrero de neón rojo con un mensaje visual agresivo.",
+        "titulo": "Advertencia de Neón"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Sereno / Minimalista",
+            "Paisajes / Naturaleza",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "109foto_cbaa.jpg",
+        "explicacion": "Te recomiendo una fotografía de un paisaje desértico minimalista de líneas limpias.",
+        "titulo": "Desierto Minimalista"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Sereno / Minimalista",
+            "Paisajes / Naturaleza",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "110foto_cbab.jpg",
+        "explicacion": "Te recomiendo una fotografía de colinas verdes bañadas en luz suave y relajante.",
+        "titulo": "Colinas Verdes"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Sereno / Minimalista",
+            "Paisajes / Naturaleza",
+            "Nocturna / Neón"
+        ],
+        "imagen": "111foto_cbac.jpg",
+        "explicacion": "Te recomiendo una fotografía de un cielo estrellado reflejado tranquilamente en un lago.",
+        "titulo": "Reflejo Estelar"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Sereno / Minimalista",
+            "Personas",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "112foto_cbba.jpg",
+        "explicacion": "Te recomiendo una fotografía de siluetas humanas en contemplación serena bajo el sol.",
+        "titulo": "Siluetas en la Cima"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Sereno / Minimalista",
+            "Personas",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "113foto_cbbb.jpg",
+        "explicacion": "Te recomiendo una fotografía de una escena de descanso y paz bajo palmeras.",
+        "titulo": "Descanso Tropical"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Sereno / Minimalista",
+            "Personas",
+            "Nocturna / Neón"
+        ],
+        "imagen": "114foto_cbbc.jpg",
+        "explicacion": "Te recomiendo una fotografía de personas relajándose frente a un horizonte urbano nocturno.",
+        "titulo": "Relajación Urbana"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Sereno / Minimalista",
+            "Arquitectura / Edificios",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "115foto_cbca.jpg",
+        "explicacion": "Te recomiendo una fotografía con una composición arquitectónica ordenada y limpia bajo el sol.",
+        "titulo": "Armonía Histórica"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Sereno / Minimalista",
+            "Arquitectura / Edificios",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "116foto_cbcb.jpg",
+        "explicacion": "Te recomiendo una fotografía de una iglesia rodeada de niebla etérea y mística.",
+        "titulo": "Iglesia en la Niebla"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Sereno / Minimalista",
+            "Arquitectura / Edificios",
+            "Nocturna / Neón"
+        ],
+        "imagen": "117foto_cbcc.jpg",
+        "explicacion": "Te recomiendo una fotografía de un faro iluminado transmitiendo refugio y calma.",
+        "titulo": "Vigilia del Faro"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Sereno / Minimalista",
+            "Objetos",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "118foto_cbda.jpg",
+        "explicacion": "Te recomiendo una fotografía de un bodegón minimalista beige con sombras proyectadas ordenadas.",
+        "titulo": "Podio Beige"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Sereno / Minimalista",
+            "Objetos",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "119foto_cbdb.jpg",
+        "explicacion": "Te recomiendo una fotografía que capture la frescura simple de un vaso de agua en una ventana.",
+        "titulo": "Transparencia"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Sereno / Minimalista",
+            "Objetos",
+            "Nocturna / Neón"
+        ],
+        "imagen": "120foto_cbdc.jpg",
+        "explicacion": "Te recomiendo una fotografía de un pastel blanco iluminado en un ambiente nocturno acogedor.",
+        "titulo": "Pastel Nocturno"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Alegre / Vibrante",
+            "Paisajes / Naturaleza",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "121foto_ccaa.jpg",
+        "explicacion": "Te recomiendo una fotografía de un campo de flores vibrantes explotando bajo el sol.",
+        "titulo": "Campo de Amapolas"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Alegre / Vibrante",
+            "Paisajes / Naturaleza",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "122foto_ccab.jpg",
+        "explicacion": "Te recomiendo una fotografía de un detalle floral fresco y delicado en una cesta.",
+        "titulo": "Micro-Paisaje Floral"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Alegre / Vibrante",
+            "Paisajes / Naturaleza",
+            "Nocturna / Neón"
+        ],
+        "imagen": "123foto_ccac.jpg",
+        "explicacion": "Te recomiendo una fotografía de fuegos artificiales estallando sobre la bahía en una celebración nocturna.",
+        "titulo": "La Pirotecnia sobre la Bahía"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Alegre / Vibrante",
+            "Personas",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "124foto_ccba.jpg",
+        "explicacion": "Te recomiendo una fotografía de una mujer sonriendo genuinamente junto al agua bajo luz solar directa.",
+        "titulo": "Sonrisa junto al Lago"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Alegre / Vibrante",
+            "Personas",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "125foto_ccbb.jpg",
+        "explicacion": "Te recomiendo una fotografía de una mujer elegante en un jardín capturada con luz suave y romántica.",
+        "titulo": "Elegancia en el Jardín"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Alegre / Vibrante",
+            "Personas",
+            "Nocturna / Neón"
+        ],
+        "imagen": "126foto_ccbc.jpg",
+        "explicacion": "Te recomiendo una fotografía de un grupo de personas bailando con euforia en una fiesta nocturna.",
+        "titulo": "Euforia en la Pista de Baile"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Alegre / Vibrante",
+            "Arquitectura / Edificios",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "127foto_ccca.jpg",
+        "explicacion": "Te recomiendo una fotografía de arquitectura geométrica con colores vibrantes y sombras definidas.",
+        "titulo": "Geometría Cromática y Sombras"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Alegre / Vibrante",
+            "Arquitectura / Edificios",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "128foto_cccb.jpg",
+        "explicacion": "Te recomiendo una fotografía de un edificio bajo un cielo pastel con una estética onírica y suave.",
+        "titulo": "Sueño Pastel Urbano"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Alegre / Vibrante",
+            "Arquitectura / Edificios",
+            "Nocturna / Neón"
+        ],
+        "imagen": "129foto_cccc.jpg",
+        "explicacion": "Te recomiendo una fotografía de larga exposición de una atracción de feria creando estelas de luz nocturnas.",
+        "titulo": "Cinética de Feria"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Alegre / Vibrante",
+            "Objetos",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "130foto_ccda.jpg",
+        "explicacion": "Te recomiendo una fotografía de globos de colores ascendiendo hacia un cielo azul bajo luz dura.",
+        "titulo": "Ascensión de Globos"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Alegre / Vibrante",
+            "Objetos",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "131foto_ccdb.jpg",
+	    "explicacion": "Te recomiendo una fotografía de dulces de colores pastel con una iluminación suave y apetecible.",
+        "titulo": "Dulzura Pastel"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Alegre / Vibrante",
+            "Objetos",
+            "Nocturna / Neón"
+        ],
+        "imagen": "132foto_ccdc.jpg",
+        "explicacion": "Te recomiendo una fotografía de un letrero de neón con un mensaje esperanzador brillando en la oscuridad.",
+        "titulo": "El Mantra de Neón"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Nostálgico / Melancólico",
+            "Paisajes / Naturaleza",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "133foto_cdaa.jpg",
+        "explicacion": "Te recomiendo una fotografía de un paisaje urbano histórico bañado por la luz dorada del atardecer.",
+        "titulo": "Atardecer en la Ciudad Histórica"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Nostálgico / Melancólico",
+            "Paisajes / Naturaleza",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "134foto_cdab.jpg",
+        "explicacion": "Te recomiendo una fotografía de un bosque otoñal con niebla que evoca una memoria difusa.",
+        "titulo": "El Bosque de la Memoria"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Nostálgico / Melancólico",
+            "Paisajes / Naturaleza",
+            "Nocturna / Neón"
+        ],
+        "imagen": "135foto_cdac.jpg",
+        "explicacion": "Te recomiendo una fotografía de un hotel antiguo aislado en las montañas bajo un cielo nocturno.",
+        "titulo": "El Hotel en la Montaña Estrellada"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Nostálgico / Melancólico",
+            "Personas",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "136foto_cdba.jpg",
+		"explicacion": "Te recomiendo una fotografía de una silueta humana proyectando una sombra larga y dramática.",
+        "titulo": "La Sombra del Pasado"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Nostálgico / Melancólico",
+            "Personas",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "137foto_cdbb.jpg",
+        "explicacion": "Te recomiendo una fotografía de una mujer con vestido fluido descansando en el campo bajo luz suave.",
+        "titulo": "Retrato en el Campo"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Nostálgico / Melancólico",
+            "Personas",
+            "Nocturna / Neón"
+        ],
+        "imagen": "138foto_cdbc.jpg",
+        "explicacion": "Te recomiendo una fotografía de una persona esperando junto a una ventana en la soledad de la noche.",
+        "titulo": "Espera en la Ventana"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Nostálgico / Melancólico",
+            "Arquitectura / Edificios",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "139foto_cdca.jpg",
+        "explicacion": "Te recomiendo una fotografía de una fachada antigua texturizada por la luz moteada del sol.",
+        "titulo": "Texturas del Tiempo"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Nostálgico / Melancólico",
+            "Arquitectura / Edificios",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "140foto_cdcb.jpg",
+        "explicacion": "Te recomiendo una fotografía de una torre de reloj en una ciudad histórica bajo la luz suave del amanecer.",
+        "titulo": "Amanecer en Edimburgo"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Nostálgico / Melancólico",
+            "Arquitectura / Edificios",
+            "Nocturna / Neón"
+        ],
+        "imagen": "141foto_cdcc.jpg",
+        "explicacion": "Te recomiendo una fotografía de un edificio Art Deco iluminado que evoca el glamour nocturno.",
+        "titulo": "El Brillo Art Deco"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Nostálgico / Melancólico",
+            "Objetos",
+            "Luz dura (alto contraste)"
+        ],
+        "imagen": "142foto_cdda.jpg",
+        "explicacion": "Te recomiendo una fotografía de muebles de madera iluminados por un haz de luz solar directa.",
+        "titulo": "Muebles en el Haz de Luz"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Nostálgico / Melancólico",
+            "Objetos",
+            "Luz suave (difusa)"
+        ],
+        "imagen": "143foto_cddb.jpg",
+        "explicacion": "Te recomiendo una fotografía de un libro abierto y café en una atmósfera suave y confortable.",
+        "titulo": "Lectura y Café"
+    },
+    {
+        "criterios": [
+            "Disfrute visual",
+            "Nostálgico / Melancólico",
+            "Objetos",
+            "Nocturna / Neón"
+        ],
+        "imagen": "144foto_cddc.jpg",
+        "explicacion": "Te recomiendo una fotografía de un televisor CRT encendido emitiendo estática en una habitación oscura.",
+        "titulo": "La Estática del Recuerdo"
     }
 ]
